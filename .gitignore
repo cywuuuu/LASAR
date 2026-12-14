@@ -1,0 +1,31 @@
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+.DS_Store
+
+# 训练/评测产物
+output_dir_*/
+results/
+temp/
+logs/
+wandb/
+checkpoints/
+*.safetensors
+*.pt
+*.pth
+*.bin
+
+# 数据与缓存
+/data/
+*.parquet
+*.csv
+*.jsonl
+*.npy
+*.npz
+*.seg_cache.json
+cache/

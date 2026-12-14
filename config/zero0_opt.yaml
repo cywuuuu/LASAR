@@ -1,0 +1,12 @@
+compute_environment: LOCAL_MACHINE
+distributed_type: DEEPSPEED
+num_machines: 1
+mixed_precision: bf16
+
+deepspeed_config:
+  zero_stage: 0
+  gradient_clipping: auto
+  offload_optimizer_device: none
+  offload_param_device: none
+  gradient_accumulation_steps: 8
+debug: false
